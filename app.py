@@ -30,7 +30,7 @@ if nome:
                     else:
                         st.info("Prefiro lasanha com você 😄")
 
-                    st.markdown("### ❤️ Amor da vida do Adauto ❤️")
+                    st.markdown("### ❤️ Amor da vida do Adauto ❤️ TE AMO INFINITO")
 
             else:
                 st.error("Senha incorreta!")
